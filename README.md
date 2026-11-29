@@ -20,10 +20,10 @@
 
 ## Focus
 
-AI駆動開発とネットワーク・サーバ構築が趣味です。
+AI 駆動開発とネットワーク・サーバー構築が趣味です。
 このアカウントは検証・習作を含むコードの保管庫です。経歴・資格・構築事例などの整理されたアウトプットは [ポートフォリオサイト](https://www.termnix-it.jp) にまとめています。
 
-公開リポジトリの中身は、Claude Code / Codex を育てるハーネスと MCP サーバー、Rust で作る Windows 向けデスクトップツール、React と Three.js の Web アプリ、ローカル LLM を使った Discord Bot、自宅 Ubuntu サーバーの基盤、Godot 4 のゲーム、Terraform で検証する AWS 構成が中心です。
+公開リポジトリは、Claude Code / Codex への指示ファイルを育てるハーネスと MCP サーバー、Rust や Electron で作る Windows 向けデスクトップツール、React と Three.js の Web アプリ、ローカル LLM を使った Discord Bot、自宅 Ubuntu サーバーの基盤、Godot 4 のゲーム、Terraform で検証する AWS 構成が中心です。
 
 <p>
   <img src="https://img.shields.io/badge/Home%20Lab-0f172a?style=flat-square&logo=linuxcontainers&logoColor=white" alt="Home Lab" />
@@ -51,15 +51,15 @@ AI駆動開発とネットワーク・サーバ構築が趣味です。
 
 | テーマ | 代表リポジトリ | 内容 |
 | --- | --- | --- |
-| AI エージェント | [Codex-Harness](https://github.com/Termnix-IT/Codex-Harness)<br>[DevEnvironmentInspector](https://github.com/Termnix-IT/DevEnvironmentInspector) | エージェントへの指示ファイルを育てるハーネスと、開発環境を調べる MCP サーバー |
-| 自宅インフラ | [MyInfraServiceBox](https://github.com/Termnix-IT/MyInfraServiceBox) | 自宅の Ubuntu サーバーで宅内向け Web サービスを動かすポータル・共有 PostgreSQL・デプロイ CLI |
-| デスクトップツール | [PortManagerTool](https://github.com/Termnix-IT/PortManagerTool)<br>[oterm](https://github.com/Termnix-IT/oterm) | Rust / Electron で作る Windows 向けのポート管理ツールと自作ターミナル |
-| Web・3D | [PoseRef](https://github.com/Termnix-IT/PoseRef)<br>[pirafu-playground](https://github.com/Termnix-IT/pirafu-playground) | 画像生成 AI 向けのポーズ参考画像ツールと、自作 Web アプリ・ミニゲームの置き場 |
-| ゲーム | [DungeonRemnant](https://github.com/Termnix-IT/DungeonRemnant) | Godot 製の見下ろし型アクションローグライト（開発中） |
+| AI エージェント | [Codex-Harness](https://github.com/Termnix-IT/Codex-Harness)<br>[DevEnvironmentInspector](https://github.com/Termnix-IT/DevEnvironmentInspector) | エージェントへの指示ファイルを育てるハーネスと、開発環境を調べる MCP サーバーです。 |
+| 自宅インフラ | [MyInfraServiceBox](https://github.com/Termnix-IT/MyInfraServiceBox) | 自宅の Ubuntu サーバーで、自宅 LAN 内で使う Web サービスを動かすための、ポータル・共有 PostgreSQL・デプロイ CLI です。 |
+| デスクトップツール | [PortManagerTool](https://github.com/Termnix-IT/PortManagerTool)<br>[oterm](https://github.com/Termnix-IT/oterm) | Rust と Electron で作るポート管理ツールと、Rust で作る自作ターミナルです。 |
+| Web・3D | [PoseRef](https://github.com/Termnix-IT/PoseRef)<br>[pirafu-playground](https://github.com/Termnix-IT/pirafu-playground) | 画像生成 AI 向けのポーズ参考画像を作るツールと、自作 Web アプリ・ミニゲームをまとめた置き場です。 |
+| ゲーム | [DungeonRemnant](https://github.com/Termnix-IT/DungeonRemnant) | Godot で開発している見下ろし型アクションローグライトです。 |
 
 ## Arcade
 
-ブラウザでそのまま遊べる・使える作品です。ほかの作品は [Pirafu2411 Playground](https://pirafu2411.pages.dev) にまとめています。
+ブラウザでそのまま遊んだり使ったりできる作品です。ほかの作品は [Pirafu2411 Playground](https://pirafu2411.pages.dev) にまとめています。
 
 <table>
   <tr>
@@ -68,7 +68,7 @@ AI駆動開発とネットワーク・サーバ構築が趣味です。
         <img src="https://raw.githubusercontent.com/Termnix-IT/pirafu-playground/main/catalog/media/dopasweeper/b02168cd815881b79a82cc04ceb59382b3ce3db095514588144023570390ebbd.png" alt="DOPASWEEPER のタイトルロゴ" />
       </a>
       <br /><b>DOPASWEEPER</b>
-      <br /><sub>60 秒でどこまで開けるかを競う、演出過剰なマインスイーパー</sub>
+      <br /><sub>60 秒でどこまで開けられるかを競う、演出過剰なマインスイーパーです。</sub>
       <br /><a href="https://pirafu-dopasweeper.pages.dev"><img src="https://img.shields.io/badge/%E2%96%B6%20Play-22c55e?style=for-the-badge" alt="Play" /></a>
     </td>
     <td align="center" width="33%">
@@ -76,7 +76,7 @@ AI駆動開発とネットワーク・サーバ構築が趣味です。
         <img src="https://raw.githubusercontent.com/Termnix-IT/PoseRef/main/pirafu/media/thumbnail.png" alt="PoseRef の編集画面" />
       </a>
       <br /><b>PoseRef</b>
-      <br /><sub>マネキンにポーズを付けて、画像生成 AI 用の参考画像を書き出す</sub>
+      <br /><sub>マネキンにポーズを付けて、画像生成 AI 用の参考画像を書き出せるツールです。</sub>
       <br /><a href="https://pirafu-poseref.pages.dev"><img src="https://img.shields.io/badge/%E2%96%B6%20Open-1d4ed8?style=for-the-badge" alt="Open" /></a>
     </td>
     <td align="center" width="33%">
@@ -84,7 +84,7 @@ AI駆動開発とネットワーク・サーバ構築が趣味です。
         <img src="https://raw.githubusercontent.com/Termnix-IT/pirafu-playground/main/public/og-image.png" alt="Pirafu2411 Playground のロゴ" />
       </a>
       <br /><b>Pirafu2411 Playground</b>
-      <br /><sub>自作のミニゲーム・Web アプリ・ツールの一覧</sub>
+      <br /><sub>自作のミニゲーム・Web アプリ・ツールを一覧で公開しています。</sub>
       <br /><a href="https://pirafu2411.pages.dev"><img src="https://img.shields.io/badge/%E2%96%B6%20Visit-7c3aed?style=for-the-badge" alt="Visit" /></a>
     </td>
   </tr>
@@ -99,7 +99,7 @@ AI駆動開発とネットワーク・サーバ構築が趣味です。
 </div>
 
 <div align="center">
-  <sub>※ 言語比率は公開リポジトリの実測値です。業務・学習での比重は <a href="https://www.termnix-it.jp">ポートフォリオサイト</a> を参照ください。</sub>
+  <sub>※ 言語比率は公開リポジトリの実測値です。業務・学習での比重は <a href="https://www.termnix-it.jp">ポートフォリオサイト</a> をご参照ください。</sub>
 </div>
 
 ## Activity
